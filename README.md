@@ -71,3 +71,11 @@ Use the morning skill for Victor's existing daily/weekly fleet summaries and the
 Install each complete named directory under `skills/` through the target runtime's approved route. Do not install this authoring repository wholesale or copy these nested skills into the base health-report package. Include the diagnosis package's two references. Validate packages with the current Z AI Skill Developer validator and the target OpenClaw Skill Creator validator, then verify native discovery and one real task. Source publication, installation, discovery and successful task execution are separate results.
 
 The Notion Skills SOPs are the maintained human operating guides; the linked Jack-Work assignment tracks this change. Neither the SOPs nor job prompts are maintained as parallel documents in GitHub.
+
+### When to use
+
+Use the base health-report skill for an individual agent's approved read-only check. Use the morning specialist for Victor's existing fleet summaries and the diagnosis specialist for assigned faults and authorized repairs.
+
+### Do not use
+
+Do not use any package to expand access, bypass Jack's approval boundaries, create schedules or expose secrets. Publishing these technical sources does not approve a production repair or prove deployment.
