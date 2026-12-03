@@ -16,6 +16,7 @@ description: Diagnose Victor's assigned infrastructure faults, propose scoped re
 - Continue unrelated authorized work while a decision is pending.
 - For fleet work, read [Fleet safeguards](references/fleet-safeguards.md); these apply to investigation and authorized changes.
 - Load `z-agent-communication` for human reports and `z-agent-activity-log` for meaningful milestones.
+- Communication governs wording and reader fit. This skill governs technical diagnosis and verification; the calling workflow owns report structure and length. The 80-180-word assignment-comment guide is not a fleet-report limit or a reason to add irrelevant assignment fields.
 - If a required skill cannot load, identify the exact missing dependency and continue only work supported by the existing approved procedure. Use available approved journal/Tech Updates routes for the record, identify any unsaved activity-log update as pending, and do not claim the missing skill ran.
 
 ## Check prior work and the current target
