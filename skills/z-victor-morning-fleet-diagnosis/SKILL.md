@@ -14,7 +14,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - `z-agent-communication` governs wording and reader fit. This skill governs fleet-report structure, technical content and length; the 80-180-word assignment-comment guide is not a fleet-report limit or a requirement to add assignment fields.
 - Load `z-agent-communication` before writing to Jack and `z-agent-activity-log` for meaningful milestones.
 - Read [Shared fleet safeguards](../z-victor-diagnosis-and-solutions/references/fleet-safeguards.md) from the co-installed diagnosis package before starting. Use `z-victor-diagnosis-and-solutions` for material investigations.
-- If a required skill cannot load, identify the exact missing dependency and use the existing approved procedure for work it supports. Do not silently claim this workflow ran.
+- If a required skill cannot load, identify the exact missing dependency and continue only work supported by the installed health-report/communication skills and the current [Morning fleet SOP](https://app.notion.com/p/42ba3e33d581817e9840eea2641f3aec), when available. Preserve current task authority; do not depend on a retired health-operations.md file or claim the missing skill ran.
 
 ## Start from the existing collection
 
@@ -50,7 +50,8 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 
 ## Diagnose current findings
 
-- Review every missing or incomplete report, current operating failure and unresolved finding.
+- Review every collector error, missing or incomplete report, current operating failure and unresolved finding.
+- For an operating failure, check the original scheduled-run receipt and complete saved check result, then the owning service/process state, relevant logs and memory pressure. Confirm exact timestamps and the active owning-agent database before drawing conclusions.
 - Prioritize serious exposure and lost useful work: messaging, scheduled deliverables, memory save/recall and repeated failures.
 - Use `z-victor-diagnosis-and-solutions` for material findings and targeted read-only checks.
 - Compare equal-duration log windows using the same service and matching rules.
@@ -94,6 +95,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - Say exactly what Jack must decide, or say no decision is needed.
 - Apply the communication skill's before-sending check. Do not report all-clear while serious findings or required checks remain unresolved.
 - Update the existing owning GitHub issue with findings, actual changes, verification and next action. Read back saved issue comments and journal/Tech Updates/activity records through approved routes.
+- Report actual authorized fleet changes accurately. Do not copy an individual read-only report's mandatory "No changes were made" sentence when an authorized reporting or infrastructure repair was performed.
 - Preserve material findings despite a passing gateway probe. Classify temporary recovery separately from a verified repair.
 - Do not claim the next original scheduled run passed before observing its receipt and saved result.
 - Finish only when each material finding has a supported disposition and next action; leave original-run acceptance or other unresolved conditions open.
