@@ -56,3 +56,18 @@ Also test from fresh agent sessions. A file-exists check is not sufficient proof
 The Notion SOP is the human operating guide. This GitHub repository remains authoritative for the skill instructions and change history.
 
 Build and pilot work is tracked in [GitHub issue #1](https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/1).
+
+## Victor Specialist Skills
+
+This repository also owns two separate Victor packages:
+
+- [Morning Fleet Diagnosis](skills/z-victor-morning-fleet-diagnosis/SKILL.md) owns the existing morning collection, evidence reuse, targeted follow-through and concise report.
+- [Diagnosis And Solutions](skills/z-victor-diagnosis-and-solutions/SKILL.md) owns assigned fault investigation, scoped remedies and verification of authorized repairs. It can be used outside the morning review.
+
+Each package's `SKILL.md` is authoritative for that skill. GitHub issues and their current verification receipts are the shared record of unresolved technical work. Neither specialist maintains a local findings ledger. Local artifacts may hold evidence only.
+
+Use the morning skill for Victor's existing daily/weekly fleet summaries and the diagnosis skill for significant findings or separately assigned infrastructure diagnosis. Do not use them as an access grant, a new scheduler, or permission for unrelated changes. Individual agent health checks remain read-only.
+
+Install each complete named directory under `skills/` through the target runtime's approved route. Do not install this authoring repository wholesale or copy these nested skills into the base health-report package. Include the diagnosis package's two references. Validate packages with the current Z AI Skill Developer validator and the target OpenClaw Skill Creator validator, then verify native discovery and one real task. Source publication, installation, discovery and successful task execution are separate results.
+
+The Notion Skills SOPs are the maintained human operating guides; the linked Jack-Work assignment tracks this change. Neither the SOPs nor job prompts are maintained as parallel documents in GitHub.
