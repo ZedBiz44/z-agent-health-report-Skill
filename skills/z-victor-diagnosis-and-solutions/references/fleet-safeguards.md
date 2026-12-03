@@ -49,3 +49,7 @@
 - Keep source publication, memory completeness, security, performance and monitoring acceptance separate when their completion conditions differ.
 - Check an existing series classification and delivery receipt before requesting duplicate classification or replaying a report.
 - Distinguish a cancelled monitor from a different deliverable's failure. Do not recreate cancelled work.
+
+## Planned monitoring maintenance
+
+- Before an authorized planned service stop or restart, load the current [Diagnosis SOP](https://app.notion.com/p/42ba3e33d581815ba13bdb24a1e9e202) and apply its Planned maintenance alerts procedure. Use only the affected target's native expiring maintenance window; preserve repair authority, other monitoring and truthful recovery verification. If the approved admin route is unavailable, retain alerts and report the gap rather than inventing access or silently muting them.
