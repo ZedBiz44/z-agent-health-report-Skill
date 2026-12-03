@@ -1,5 +1,11 @@
 # Changelog
 
+## Weekly Markdown-size audit, December 3, 2026
+
+- Add a read-only serial fleet Markdown-size helper to Victor's existing weekly morning review, with platform-specific budgets, honest Unknowns, safe metadata-only output and no automatic editing.
+- Add threshold/privacy/coverage boundary tests and a complete LF-normalized morning runtime package with SHA256 manifest.
+- Preserve daily behavior, individual health runners and all schedule/model/delivery/runtime settings.
+
 ## 0.4.0 candidate, not released
 
 - Add separate Victor morning fleet diagnosis and general diagnosis/authorized-repair packages.

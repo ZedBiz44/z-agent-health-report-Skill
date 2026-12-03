@@ -81,3 +81,9 @@ Use the base health-report skill for an individual agent's approved read-only ch
 ### Do not use
 
 Do not use any package to expand access, bypass Jack's approval boundaries, create schedules or expose secrets. Publishing these technical sources does not approve a production repair or prove deployment.
+
+## Weekly Markdown-size audit
+
+Victor's existing weekly morning review now performs a serial read-only size inventory across the approved fleet. It compares OpenClaw AGENTS with the ZedBiz preferred range and current runtime budgets, respects Hermes context/memory rules, checks skill-entrypoint line counts, and preserves unknown coverage. Files are never trimmed automatically.
+
+Build with `python3 scripts/build-victor-morning-package.py`. Install the complete `dist/z-victor-morning-fleet-diagnosis/` package and verify `dist/victor-morning-manifest.json`, together with the unchanged required diagnosis package. The private result artifact belongs to existing weekly evidence and GitHub issue follow-through, not a local issue ledger. Human procedure and job prompt remain maintained in the existing Notion SOP.

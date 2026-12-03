@@ -38,6 +38,13 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - A collector error, unreadable report or missing report means unverified health, not a confirmed outage or pass.
 - Keep original collection counts separate from later diagnosis and recovery results.
 
+## Weekly Markdown size audit
+
+- In weekly mode only, read [Markdown size policy](references/markdown-size-policy.md), compare its roster snapshot with the current approved Registry, then run `python3 /home/node/.openclaw/workspace/skills/z-victor-morning-fleet-diagnosis/scripts/audit-markdown-sizes.py` once. The [serial audit helper](scripts/audit-markdown-sizes.py) uses the [read-only host probe](scripts/probe-markdown-sizes.py); wait on the same process if it yields.
+- Read the complete saved size artifact and retain every expected agent, missing mapping and Unknown. Check OpenClaw AGENTS preferred range, actual per-file/USER/combined limits, Hermes-specific context/memory limits and skill-entrypoint line counts. Measure other root Markdown without inventing universal caps.
+- Above the preferred range means review the current documented exception and fresh tail verification, not a proven runtime failure. Dynamic or unidentified limits stay Unknown; bytes, UTF-16 units and Hermes Unicode characters are distinct. File sizes do not prove actual context injection or instruction quality.
+- Summarize exceptions and exact coverage gaps in the existing weekly report, link full evidence and reconcile current owning GitHub issues before creating/repeating findings. The artifact is diagnostic evidence, not a replacement findings list. No automatic trimming, limit increases, agent restarts, repair authority or new schedules.
+
 ## Reuse afternoon evidence
 
 - Locate the latest completed afternoon collection using the existing job's saved receipt.
