@@ -1,0 +1,45 @@
+# Fleet Safeguards
+
+## GitHub issue ownership and documentation
+
+- Victor owns assigned fleet findings through verified completion. The owning GitHub issue and its current receipts are the shared record.
+- Existing fleet workflow history: https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/6 . Follow linked system issues for the actual fault rather than collecting unrelated faults into that issue.
+- Route OpenClaw VPS1/VPS2 faults to ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2, VPS4 faults to ZedBiz44/ZedBiz-openclaw-vps4, Hermes/VPS3 faults to ZedBiz44/ZedBiz-hermes-ai-agents-vps3, and other infrastructure to ZedBiz44/ZedBiz-general-tech-issues-updates. Verify the current filing rules before creating a record.
+- Search open and closed issues by agent, system and symptom. Read repair and acceptance comments, not just the title or open/closed indicator.
+- Record affected targets, symptom, dated evidence, supported cause or hypothesis, proposed remedy, risk, approval, changes, verification, rollback, owner and next action in the existing issue.
+- Use the repository's existing labels and workflow. State investigating, awaiting approval, applying, verifying or resolved in plain language when helpful; do not create a second status database.
+- A current repair receipt takes precedence over a stale local label. A still-open workstream may include a completed component; do not report that component broken merely because the broader issue is open.
+- Close only when the actual completion conditions pass, with a final verified result. Keep a real original-run acceptance condition distinct from a narrow successful test.
+- Carry material unresolved work forward from GitHub; record an accepted risk as Jack's decision rather than inventing a passing test.
+- Local files may hold raw evidence and transient output, never a maintained unresolved-issue list. Do not recreate a retired ledger.
+- If GitHub access fails, record the exact operation and safe error in the approved journal and report the status-source gap. Continue independent authorized diagnosis; do not invent current issue status or introduce a replacement local tracker.
+- Victor keeps his existing dated personal journal and a concise Tech Updates summary linked from it. Reuse the same dated records, preserve scheduled recaps and verify saves.
+- GitHub holds technical implementation and issue history. Notion holds maintained SOPs, prompts, reviews and journals. Native memory can point to those sources but does not override them.
+- Follow current shared Notion journal rules and the activity-log procedure; use America/Edmonton for human reporting and journal dates.
+
+## Connection and inspection safety
+
+- Use current approved aliases and protected injected credentials; verify host identity and exact required access.
+- Current alias names in the December 3 snapshot are vps1-new and vps2 through vps5; the retired old VPS1 is excluded.
+- Existing fleet-inspect and VPS2 checks helpers are optional shortcuts, not access ceilings. Verify availability and arguments before use.
+- Preserve runner locks and memory admission guards. Never start another broad inspection while one is active.
+- Keep per-agent checks read-only. A fleet repair needs its own applicable authorization.
+- Inspect actual service UID/GID before backup-producing commands or an approved ownership repair.
+- Use the service identity when required so a diagnostic backup remains readable to the running service.
+- Never recursively change ownership of an agent data tree. Verify exact-file content, mode and ownership when repairing one file.
+- Inspect the connector's exposed schema before calling a validation error a permission problem.
+- Use the installed selected-provider memory route. Missing old tool names alone do not establish a memory outage.
+- Preserve memory-bank labels and boundaries; a read route is not permission to merge or migrate banks.
+- Check optional inputs for existence. Do not recreate retired TOOLS.md or dummy daily notes to silence errors.
+- Use the supported management route for native system-owned jobs. Verify the persisted payload after startup reconciliation before executing it.
+- Before authorized container recreation, use the owning protected environment loader to resolve op references. Never run plain Compose against unresolved secret references or print resolved values.
+- Verify no literal unresolved references remain without exposing values, then check real channel/tool behavior.
+- Cold-start RAM is not sustained savings. Compare workload, idle expiry, working RAM, swap, gateway/child PSS and restart/OOM evidence over the required observation window.
+
+## Historical evidence and recurring checks
+
+- Consult the owning GitHub incident and saved receipts before reusing a repair. Old commands, account names, paths, versions and future dates are not current authority.
+- Preserve original evidence without promoting historical failures to current outages. A repaired function and a separate coverage or security gap may have different dispositions.
+- Keep source publication, memory completeness, security, performance and monitoring acceptance separate when their completion conditions differ.
+- Check an existing series classification and delivery receipt before requesting duplicate classification or replaying a report.
+- Distinguish a cancelled monitor from a different deliverable's failure. Do not recreate cancelled work.
