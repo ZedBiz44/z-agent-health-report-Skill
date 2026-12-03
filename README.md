@@ -1,6 +1,8 @@
 # z-agent-health-report
 
-Version: 0.3.0
+Repository bundle: 0.4.0 release candidate
+
+Base health-report package: 0.3.0, with behavior unchanged. The candidate adds the two separate Victor specialist packages; it is not a deployed release.
 
 This repository is the technical source of truth for the ZedBiz agent health-report skill. It gives an OpenClaw or Hermes agent a lean, read-only daily or weekly health check and a short human-readable report.
 
