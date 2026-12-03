@@ -16,12 +16,14 @@ description: Diagnose Victor's assigned infrastructure faults, propose scoped re
 - Continue unrelated authorized work while a decision is pending.
 - For fleet work, read [Fleet safeguards](references/fleet-safeguards.md); these apply to investigation and authorized changes.
 - Load `z-agent-communication` for human reports and `z-agent-activity-log` for meaningful milestones.
+- If a required skill cannot load, identify the exact missing dependency and continue only work supported by the existing approved procedure. Use available approved journal/Tech Updates routes for the record, identify any unsaved activity-log update as pending, and do not claim the missing skill ran.
 
 ## Check prior work and the current target
 
 - Search native memory for context, then fetch the owning GitHub issue and its current repair/verification receipts before proposing another fix. Search open and closed issues to avoid duplication.
+- If no owning issue exists for a fresh fault, follow the linked shared safeguards' new-issue path. If GitHub is unavailable, journal the finding and reconcile/create the issue when access returns before treating filing as complete.
 - GitHub issues are the shared record of unresolved technical work. Do not create, consult or maintain a local findings ledger. A verified repair receipt supersedes an older local status; reopen only for demonstrated recurrence.
-- Read a matching [Verified pattern](references/verified-patterns.md). Past fixes are candidates, not commands to replay.
+- Read a matching [Recovered pattern](references/verified-patterns.md). Past fixes are candidates, not commands to replay.
 - Confirm current versions, identities, paths and GitHub issue status; an old future acceptance date is not a new assignment.
 - Use the current protected runtime connection reference, not this skill as a credential inventory.
 - The December 3 snapshot uses aliases `vps1-new`, `vps2`, `vps3`, `vps4` and `vps5`. Recheck target identity and approved access for the exact operation.
