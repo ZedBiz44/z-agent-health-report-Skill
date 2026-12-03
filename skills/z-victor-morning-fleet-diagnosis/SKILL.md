@@ -12,7 +12,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - Individual agents' `z-agent-health-report` checks remain read-only and unchanged.
 - This skill creates no schedule, access grant or repair authorization.
 - Load `z-agent-communication` before writing to Jack and `z-agent-activity-log` for meaningful milestones.
-- Read `z-victor-diagnosis-and-solutions` and its linked fleet safeguards before investigating findings.
+- Read [Shared fleet safeguards](../z-victor-diagnosis-and-solutions/references/fleet-safeguards.md) from the co-installed diagnosis package before starting. Use `z-victor-diagnosis-and-solutions` for material investigations.
 - If a required skill cannot load, identify the exact missing dependency and use the existing approved procedure for work it supports. Do not silently claim this workflow ran.
 
 ## Start from the existing collection
@@ -21,6 +21,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - Read applicable AGENTS.md authority and fetch current issues and recent repair/verification receipts from the owning GitHub repositories.
 - Use GitHub issues as the shared record of unresolved technical work. Do not create, read or maintain a separate local findings ledger.
 - Start with the existing fleet-health workstream issue, follow linked owning issues, and search open and closed issues for each affected agent/system. Read current comments before treating an older warning as unresolved.
+- For a fresh fault with no owning issue, follow the shared safeguards' new-issue path. If GitHub is unavailable, preserve the finding in the approved journal and reconcile/create the issue when access returns; do not leave it as an unfiled journal-only finding.
 - A verified repair receipt supersedes an older local label. Do not reopen a completed fault without evidence of recurrence; record pending scheduled-run acceptance only when that original acceptance condition remains unmet.
 - Local artifacts may retain check evidence, never a competing current issue status. If GitHub cannot be read, report that exact source gap and do not present cached status as current.
 - Verify the roster from the current owning source. The December 3 snapshot names 17 agents, including Roy; do not freeze that count as a permanent roster.
