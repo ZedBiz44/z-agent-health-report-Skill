@@ -12,12 +12,13 @@ description: Diagnose Victor's assigned infrastructure faults, propose scoped re
 - Diagnose mode follows Diagnose, Solution, Confirmation, Act. Diagnosis is read-only; recording findings does not authorize repair.
 - Get-er-Done or repair assignments authorize necessary reversible work within their stated scope. Do not ask again for work already authorized.
 - Access parity with Cody does not grant unrelated repair, destructive action, spending, publication or privilege changes.
+- Honor the Cody-equivalent assigned-server access already granted by Jack, within current AGENTS.md and task authority. Do not invent a separate Victor-only reporting/repair ceiling or reinstate superseded fixed-reader restrictions.
 - If a material new issue invalidates an approved plan, stop the affected change, diagnose it and present the revised solution for Jack's confirmation.
 - Continue unrelated authorized work while a decision is pending.
 - For fleet work, read [Fleet safeguards](references/fleet-safeguards.md); these apply to investigation and authorized changes.
 - Load `z-agent-communication` for human reports and `z-agent-activity-log` for meaningful milestones.
 - Communication governs wording and reader fit. This skill governs technical diagnosis and verification; the calling workflow owns report structure and length. The 80-180-word assignment-comment guide is not a fleet-report limit or a reason to add irrelevant assignment fields.
-- If a required skill cannot load, identify the exact missing dependency and continue only work supported by the existing approved procedure. Use available approved journal/Tech Updates routes for the record, identify any unsaved activity-log update as pending, and do not claim the missing skill ran.
+- If a required skill cannot load, identify the exact missing dependency and continue only work supported by the existing approved tools and current [Diagnosis SOP](https://app.notion.com/p/42ba3e33d581815ba13bdb24a1e9e202), when available. Do not depend on a retired health-operations.md file. Use available approved journal/Tech Updates routes for the record, identify any unsaved activity-log update as pending, and do not claim the missing skill ran.
 
 ## Check prior work and the current target
 
@@ -31,6 +32,7 @@ description: Diagnose Victor's assigned infrastructure faults, propose scoped re
 - Do not restore retired `victor-ssh.py`, old VPS1 access, obsolete keys or disabled host verification.
 - Read only the owning agent's relevant errors, configuration metadata and operational evidence needed for assigned work.
 - Distinguish connectivity, authentication, permission and schema failures. Record route, operation and sanitized error.
+- Keep an unresolved access gap open in the owning GitHub issue with the exact missing read and smallest proposed remedy, including a scoped permission change only when the permission failure is demonstrated. An access gap is not completed diagnosis; continue independent authorized work on other targets.
 - Use the verified active agent database; never substitute a stale or different agent database.
 - Do not widen session visibility or read raw transcripts to bypass supported history restrictions.
 - Do not print credentials, full environment files or unrelated private content.
