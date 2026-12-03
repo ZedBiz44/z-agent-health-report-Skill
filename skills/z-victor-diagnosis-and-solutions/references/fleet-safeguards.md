@@ -7,6 +7,7 @@
 - Route OpenClaw VPS1/VPS2 faults to ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2, VPS4 faults to ZedBiz44/ZedBiz-openclaw-vps4, Hermes/VPS3 faults to ZedBiz44/ZedBiz-hermes-ai-agents-vps3, and other infrastructure to ZedBiz44/ZedBiz-general-tech-issues-updates. Verify the current filing rules before creating a record.
 - Search open and closed issues by agent, system and symptom. Read repair and acceptance comments, not just the title or open/closed indicator.
 - Record affected targets, symptom, dated evidence, supported cause or hypothesis, proposed remedy, risk, approval, changes, verification, rollback, owner and next action in the existing issue.
+- Preserve first-seen and last-seen timestamps and existing finding identifiers when linking older evidence; use the owning GitHub issue as the current status record, not a local ledger.
 - If a fresh fault has no owning issue after searching open and closed records, create one in the correct owning repository. Include the affected target/function, symptom, dated evidence, cause or clearly unproven hypothesis, proposed remedy or exact diagnostic next step, risk, approval, backup/rollback when applicable, owner and next action. State unknown fields honestly rather than inventing a repair.
 - Use the repository's existing agent/system/type/status labels where available and its current filing format; do not change label definitions to file a finding. Link the new issue from the fleet workstream when fleet follow-through needs it, then read back the saved issue before calling it filed.
 - Use the repository's existing labels and workflow. State investigating, awaiting approval, applying, verifying or resolved in plain language when helpful; do not create a second status database.
@@ -26,7 +27,7 @@
 
 - Use current approved aliases and protected injected credentials; verify host identity and exact required access.
 - Current alias names in the December 3 snapshot are vps1-new and vps2 through vps5; the retired old VPS1 is excluded.
-- Existing fleet-inspect and VPS2 checks helpers are optional shortcuts, not access ceilings. Verify availability and arguments before use.
+- Existing `victor-fleet-inspect.py <agent>` and VPS2 `--checks` helpers are optional shortcuts, not access ceilings. Resolve their current installed paths and verify availability, applicable targets and arguments before use.
 - Preserve runner locks and memory admission guards. Never start another broad inspection while one is active.
 - Keep per-agent checks read-only. A fleet repair needs its own applicable authorization.
 - Inspect actual service UID/GID before backup-producing commands or an approved ownership repair.
