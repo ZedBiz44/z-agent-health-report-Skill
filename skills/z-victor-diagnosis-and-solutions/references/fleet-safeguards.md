@@ -17,7 +17,7 @@
 - Local files may hold raw evidence and transient output, never a maintained unresolved-issue list. Do not recreate a retired ledger.
 - If GitHub access fails, record the finding, dated evidence, owner, next action and exact failed operation/safe error in the approved journal. Mark GitHub filing pending and report the source gap; do not invent current issue status or introduce a replacement local tracker.
 - When access returns, reconcile pending journal findings against current open and closed issues first. Update an existing match or create the missing owning issue, read it back, and add its link and filed disposition to the original journal entry. This is recovery during an actual work session, not a promise of unattended retry.
-- Trigger this recovery at the start of the next daily or weekly morning run and the next relevant authorized work session. Review approved journal entries since the last successful reconciliation; preserve pending findings when access remains unavailable. Do not require the original failed run to stay active or introduce a separate local pending-findings tracker.
+- Trigger this recovery at the start of the next daily or weekly morning run, daily afternoon run and next relevant authorized work session. Review approved journal entries since the last successful reconciliation; preserve pending findings when access remains unavailable. Do not require the original failed run to stay active or introduce a separate local pending-findings tracker.
 - Continue independent authorized diagnosis while filing is unavailable. Do not claim a journal-only finding is fully recorded in GitHub.
 - Victor keeps his existing dated personal journal and a concise Tech Updates summary linked from it. Reuse the same dated records, preserve scheduled recaps and verify saves.
 - GitHub holds technical implementation and issue history. Notion holds maintained SOPs, prompts, reviews and journals. Native memory can point to those sources but does not override them.
@@ -29,7 +29,7 @@
 - Current alias names in the December 3 snapshot are vps1-new and vps2 through vps5; the retired old VPS1 is excluded.
 - Existing `victor-fleet-inspect.py <agent>` and VPS2 `--checks` helpers are optional shortcuts, not access ceilings. Resolve their current installed paths and verify availability, applicable targets and arguments before use.
 - Preserve runner locks and memory admission guards. Never start another broad inspection while one is active.
-- Keep per-agent checks read-only. A fleet repair needs its own applicable authorization.
+- Keep individual agent health runners and primary fleet collection read-only. Subsequent diagnosis in both fleet routines may apply qualifying Green repairs under [Green, Yellow and Red authority](repair-authority.md). Yellow/Red actions require Jack's exact approval; no new access or blanket repair authority.
 - Inspect actual service UID/GID before backup-producing commands or an approved ownership repair.
 - Use the service identity when required so a diagnostic backup remains readable to the running service.
 - Never recursively change ownership of an agent data tree. Verify exact-file content, mode and ownership when repairing one file.

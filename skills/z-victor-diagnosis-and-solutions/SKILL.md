@@ -1,18 +1,20 @@
 ---
 name: z-victor-diagnosis-and-solutions
-description: Diagnose Victor's assigned infrastructure faults, propose scoped remedies, and verify authorized repairs using current evidence and reusable patterns.
+description: Diagnose morning and afternoon fleet faults, complete Green repairs, and hold Yellow/Red changes for Jack's confirmation.
 ---
 
 # Diagnosis And Solutions
 
 ## Establish scope and authority
 
+- Read [Green, Yellow and Red repair authority](references/repair-authority.md) in full. It governs material findings in both morning and afternoon runs; no repair allowlist is required.
+
 - Identify target owner, server, service, symptom, affected function and requested mode.
 - Read applicable AGENTS.md and Jack's current task instruction.
-- Diagnose mode follows Diagnose, Solution, Confirmation, Act. Diagnosis is read-only; recording findings does not authorize repair.
-- Get-er-Done or repair assignments authorize necessary reversible work within their stated scope. Do not ask again for work already authorized.
+- Diagnose mode follows Diagnose, Solution, Confirmation, Act. Investigation stays read-only. Jack's standing Green authority permits qualifying Green repairs in morning and afternoon checks without another confirmation; Yellow/Red mutations wait for his exact approval.
+- Explicit task approval covers only its described action and scope. For routine fleet work, classify every proposed repair Green/Yellow/Red before writing; reversibility alone is not Green. Do not ask again for an exact action already approved.
 - Access parity with Cody does not grant unrelated repair, destructive action, spending, publication or privilege changes.
-- Honor the Cody-equivalent assigned-server access already granted by Jack, within current AGENTS.md and task authority. Do not invent a separate Victor-only reporting/repair ceiling or reinstate superseded fixed-reader restrictions.
+- Retain Cody-equivalent assigned-server access and current approved tools. The December 4 impact-based Green/Yellow/Red authority supersedes older reporting-only ceilings and broad repair wording; access alone does not authorize Yellow/Red changes.
 - If a material new issue invalidates an approved plan, stop the affected change, diagnose it and present the revised solution for Jack's confirmation.
 - Continue unrelated authorized work while a decision is pending.
 - For fleet work, read [Fleet safeguards](references/fleet-safeguards.md); these apply to investigation and authorized changes.
@@ -70,7 +72,7 @@ description: Diagnose Victor's assigned infrastructure faults, propose scoped re
 - State the affected target, exact intended change and expected practical result.
 - Include risk, backup, rollback, acceptance checks, owner and approval status.
 - Prefer the smallest functional repair; do not add architecture or optimization unrelated to the fault.
-- Recheck authority immediately before mutation. Ask Jack only for missing authority or a material scope change.
+- Recheck the complete Green/Yellow/Red classification immediately before mutation. Apply supported Green repairs and verify them now. Present Yellow/Red proposals for Jack; do not convert an unknown effect into Green.
 - Do not infer repair permission from an access grant, old receipt, passing probe or requested report.
 - Stop after three failed attempts at the same repair, or earlier if the approved plan no longer applies.
 - Preserve the last working state and explain attempts, failures and the decision needed.
@@ -83,6 +85,11 @@ description: Diagnose Victor's assigned infrastructure faults, propose scoped re
 - Preserve schedules, destinations, model, thinking, tool settings and unlimited job runtime unless Jack's assignment changes them.
 - Follow the linked fleet safeguards for ownership, memory providers, native jobs and protected environment loading.
 - Do not restart before diagnosing the service or replay a journal/message just to clear its status.
+
+## Complete diagnosis in the current run
+
+- For morning and afternoon findings, follow every material issue to a supported disposition under the authority reference. Do not finish by saving only a future diagnostic step. Unknown cause requires further safe checks until a supported assessment or demonstrated obstacle exists.
+- Preserve the original inspection and publish it on time, then continue targeted diagnosis and Green repair in the same active run. Keep later results dated separately. Approval on one finding does not stop unrelated diagnosis or Green work.
 
 ## Verify and record
 

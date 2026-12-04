@@ -7,14 +7,16 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 
 ## Purpose and limits
 
-- Use for Victor's existing daily and weekly morning fleet summaries.
+- Use for Victor's existing daily and weekly morning fleet summaries. Complete diagnosis and qualifying Green repairs in the same run; Yellow/Red changes need Jack's confirmation.
 - Victor owns fleet diagnosis and verified follow-through. Rocky is a reporting agent.
 - Individual agents' `z-agent-health-report` checks remain read-only and unchanged.
-- This skill creates no schedule, access grant or repair authorization.
+- This skill creates no new schedule or access. Apply Jack's December 4 standing Green repair authority; it does not grant Yellow/Red change approval.
 - `z-agent-communication` governs wording and reader fit. This skill governs fleet-report structure, technical content and length; the 80-180-word assignment-comment guide is not a fleet-report limit or a requirement to add assignment fields.
 - Load `z-agent-communication` before writing to Jack and `z-agent-activity-log` for meaningful milestones.
 - Read [Shared fleet safeguards](../z-victor-diagnosis-and-solutions/references/fleet-safeguards.md) from the co-installed diagnosis package before starting. Use `z-victor-diagnosis-and-solutions` for material investigations.
 - If a required skill cannot load, identify the exact missing dependency and continue only work supported by the installed health-report/communication skills and the current [Morning fleet SOP](https://app.notion.com/p/42ba3e33d581817e9840eea2641f3aec), when available. Preserve current task authority; do not depend on a retired health-operations.md file or claim the missing skill ran.
+
+- Read [Green, Yellow and Red repair authority](../z-victor-diagnosis-and-solutions/references/repair-authority.md) in full from the co-installed diagnosis package. Follow it for every material finding, not only when the report uses the word broken.
 
 ## Start from the existing collection
 
@@ -74,7 +76,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 
 ## Reach a useful stopping point
 
-- Continue proportionate authorized diagnosis until every material finding has a supported assessment and concrete proposed remedy, or an exact demonstrated obstacle.
+- Complete proportionate targeted diagnosis for every material finding in this run. Apply and verify Green remedies; prepare concrete Yellow/Red proposals for Jack. Finish only at a supported disposition or exact demonstrated obstacle under the authority reference; do not stop at unknown cause while safe diagnostic checks remain.
 - A saved next-action sentence, collected audit or delivered summary does not complete diagnosis.
 - For dependency warnings, follow the package-specific assessment in the diagnosis skill; compare affected agents separately.
 - If a preferred read fails, use an appropriate existing approved alternative and record the exact operation and safe error.
@@ -82,7 +84,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - An interim report may precede continued work in the same active run when the delivery route supports it without duplicates.
 - Do not end solely because the short-report word target has been reached.
 - If continuation becomes impossible, name the missing fact or failed operation, impact, proposed resolution and responsible person.
-- Never promise background continuation without an actual active task or process handle.
+- Never promise background continuation without an actual active task or process handle. Tomorrow's counter or a stored next-action sentence is not a substitute for current diagnosis. Do not run a broad health job again just to continue targeted work.
 - Do not add schedules, retry loops or duplicate reports to compensate for an incomplete run.
 
 ## Report and preserve ownership
