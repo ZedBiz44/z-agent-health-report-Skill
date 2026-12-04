@@ -1,6 +1,8 @@
 # z-agent-health-report
 
-Version: 0.3.0
+Repository bundle: 0.4.0 release candidate
+
+Base health-report package: 0.3.0, with behavior unchanged. Two separate Victor specialist packages are installed on Victor; their December 4 revision applies standing Green/Yellow/Red authority to morning and afternoon follow-through. Installation and original scheduled-run acceptance are recorded separately in the linked workstream.
 
 This repository is the technical source of truth for the ZedBiz agent health-report skill. It gives an OpenClaw or Hermes agent a lean, read-only daily or weekly health check and a short human-readable report.
 
@@ -56,3 +58,38 @@ Also test from fresh agent sessions. A file-exists check is not sufficient proof
 The Notion SOP is the human operating guide. This GitHub repository remains authoritative for the skill instructions and change history.
 
 Build and pilot work is tracked in [GitHub issue #1](https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/1).
+
+## Victor Specialist Skills
+
+This repository also owns two separate Victor packages:
+
+- [Morning Fleet Diagnosis](skills/z-victor-morning-fleet-diagnosis/SKILL.md) owns the existing morning collection, evidence reuse, targeted follow-through and concise report.
+- [Diagnosis And Solutions](skills/z-victor-diagnosis-and-solutions/SKILL.md) owns assigned fault investigation, scoped remedies and verification of authorized repairs. It can be used outside the morning review.
+
+Each package's `SKILL.md` is authoritative for that skill. GitHub issues and their current verification receipts are the shared record of unresolved technical work. Neither specialist maintains a local findings ledger. Local artifacts may hold evidence only.
+
+Use the morning skill for Victor's existing daily/weekly fleet summaries and the diagnosis skill for significant findings or separately assigned infrastructure diagnosis. Do not use them as an access grant, a new scheduler, or permission for unrelated changes. Individual agent health checks remain read-only.
+
+Install each complete named directory under `skills/` through the target runtime's approved route. Do not install this authoring repository wholesale or copy these nested skills into the base health-report package. Include all three diagnosis references, including repair-authority.md. Validate packages with the current Z AI Skill Developer validator and the target OpenClaw Skill Creator validator, then verify native discovery and one real task. Source publication, installation, discovery and successful task execution are separate results.
+
+The Notion Skills SOPs are the maintained human operating guides; the linked Jack-Work assignment tracks this change. Neither the SOPs nor job prompts are maintained as parallel documents in GitHub.
+
+### When to use
+
+Use the base health-report skill for an individual agent's approved read-only check. Use the morning specialist for Victor's existing fleet summaries and the diagnosis specialist for assigned faults and authorized repairs.
+
+### Do not use
+
+Do not use any package to expand access, bypass Jack's approval boundaries, create schedules or expose secrets. Publishing these technical sources does not approve a production repair or prove deployment.
+
+## Weekly Markdown-size audit
+
+Victor's existing weekly morning review now performs a serial read-only size inventory across the approved fleet. It compares OpenClaw AGENTS with the ZedBiz preferred range and current runtime budgets, respects Hermes context/memory rules, checks skill-entrypoint line counts, and preserves unknown coverage. Files are never trimmed automatically.
+
+Build with `python3 scripts/build-victor-morning-package.py`. Install the complete `dist/z-victor-morning-fleet-diagnosis/` package and verify `dist/victor-morning-manifest.json`, together with the required diagnosis package and its current manifest. The private result artifact belongs to existing weekly evidence and GitHub issue follow-through, not a local issue ledger. Human procedure and job prompt remain maintained in the existing Notion SOP.
+
+## Green, Yellow and Red authority
+
+Victor uses [the impact-based authority reference](skills/z-victor-diagnosis-and-solutions/references/repair-authority.md) for full targeted diagnosis and qualifying Green repairs in both morning and afternoon runs. No repair allowlist is required. Green requires every condition to pass; uncertainty, interruption, configuration/code/package/database/shared-service changes are at least Yellow. Destructive/data/credential/security/restore actions are Red. Yellow/Red changes await Jack's exact approval. Routine report filing and configured delivery remain authorized. Individual health runners and primary collection remain read-only. A delivered summary, unknown cause or stored next-action sentence does not complete diagnosis.
+
+Build both exact runtime packages with python3 scripts/build-victor-packages.py; verify both dist manifests and native validators before installation. The maintained human process and job messages stay in the Notion SOPs.

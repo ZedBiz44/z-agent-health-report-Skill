@@ -1,0 +1,10 @@
+{
+  "skill": "z-victor-morning-fleet-diagnosis",
+  "runtime": "dist/z-victor-morning-fleet-diagnosis",
+  "files": {
+    "SKILL.md": "9c33ece462447481f18ff98c15978f07a0a027401980f91860afe515e6e33955",
+    "references/markdown-size-policy.md": "b478a79027721fc05b1f45da464808ace64b560a93d45be70877843fb8ab8b72",
+    "scripts/audit-markdown-sizes.py": "8534961b210f13d248531fd298b0eeb866305923bd6d46c2eee348ac33a2c300",
+    "scripts/probe-markdown-sizes.py": "c9eaf1790dcddd590536c454992aca1880f185b9171318deb8bc480cb3cbba96"
+  }
+}
