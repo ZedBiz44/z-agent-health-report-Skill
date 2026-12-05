@@ -1,6 +1,6 @@
 # VPS2 health-runner adapter
 
-Date: 2026-12-05 | Agent: Cody | Status: Deployed pilot
+Date: 2026-12-05 | Agent: Cody | Status: Deployed and verified
 
 This adapter preserves the installed VPS2 lightweight gateway/channel probes and memory thresholds. It changes only the weekly CLI executable selection. The canonical runner receives the same resolver, while retaining its existing platform behavior.
 
@@ -18,7 +18,11 @@ Only Frank and Suzy are approved deployment targets. Harry's health runner, othe
 
 ## Verification and rollback
 
-Cody verified the Frank pilot on December 5 under Frank's actual service identity and process environment. The installed resolver chose Frank's own executable. Version and targeted configuration validation completed with exit zero, using the existing report lock and service memory-admission readings. No full weekly report was replayed. Suzy rollout requires the exact tested and published bytes.
+Cody verified the Frank pilot on December 5 under Frank's actual service identity and process environment. The installed resolver chose Frank's own executable. Version and targeted configuration validation completed with exit zero, using the existing report lock and service memory-admission readings. After publishing source commit `23e71c90567c940c01b061b506ee311172914a1b`, Suzy received the identical runner bytes and passed the same checks. Both installed runners have SHA256 `9dc2cc15e7899f7f2c4ddba6a3f65a0c6435915fcf5ff29294b379710af657fd`. No full weekly report was replayed.
+
+Four resolver tests, six existing runner tests, both installed native skill validators and rollback-file checks passed. Structural comparison proves the database/configuration checks, memory sampling and execution guards are unchanged, and all six weekly argument lists retain their flags. All three agents pass readiness with original service starts and schedule definitions unchanged.
+
+[Final deployment and separate Harry browser receipt](https://github.com/ZedBiz44/ZedBiz-openclaw-ai-agents-vps1-vps2/issues/691#issuecomment-7445769270)
 
 Before-images, metadata, private diagnostic output, configuration hashes and schedule-definition hashes are in `/root/cody-vps2-path-repair-20261205` on VPS2. Restore the corresponding runner before-image with its recorded owner and mode to roll back. Next original weekly-run acceptance remains separate from targeted testing.
 
