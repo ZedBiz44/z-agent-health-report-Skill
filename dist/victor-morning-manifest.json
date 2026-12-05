@@ -3,8 +3,8 @@
   "runtime": "dist/z-victor-morning-fleet-diagnosis",
   "files": {
     "SKILL.md": "ac19fcf35dca262071eb161115c0f249ffdc47fa937a612581f889824d34de47",
-    "references/markdown-size-policy.md": "b478a79027721fc05b1f45da464808ace64b560a93d45be70877843fb8ab8b72",
+    "references/markdown-size-policy.md": "8295c7303750c1b4708b382bb157d5bb59f3ef0d561d9e038e65221bb65c97a9",
     "scripts/audit-markdown-sizes.py": "8534961b210f13d248531fd298b0eeb866305923bd6d46c2eee348ac33a2c300",
-    "scripts/probe-markdown-sizes.py": "c9eaf1790dcddd590536c454992aca1880f185b9171318deb8bc480cb3cbba96"
+    "scripts/probe-markdown-sizes.py": "1199e05e7fd746395596b66be82cf4c686c7779314c8a60ea8833a04d2fa0333"
   }
 }

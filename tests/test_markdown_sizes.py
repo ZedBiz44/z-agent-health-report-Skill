@@ -38,12 +38,12 @@ class BoundaryTests(unittest.TestCase):
     def row(self,d,name):return next(r for r in d['files'] if r['file']==name)
 
     def test_preferred_boundary_and_runtime_limit_are_distinct(self):
-        for count,status in [(14000,'within_size_budget'),(14001,'review_agents_target'),(24000,'review_agents_target'),(24001,'over_runtime_limit')]:
+        for count,status in [(14001,'within_size_budget'),(17000,'within_size_budget'),(17001,'review_agents_target'),(24000,'review_agents_target'),(24001,'over_runtime_limit')]:
             (self.ws/'AGENTS.md').write_text('x'*count);self.assertEqual(self.row(self.run_probe(),'AGENTS.md')['status'],status)
 
     def test_utf16_handles_non_bmp_characters(self):
-        (self.ws/'AGENTS.md').write_text('\U0001f600'*7001)
-        row=self.row(self.run_probe(),'AGENTS.md');self.assertEqual(row['characters'],7001);self.assertEqual(row['utf16_characters'],14002);self.assertEqual(row['status'],'review_agents_target')
+        (self.ws/'AGENTS.md').write_text('\U0001f600'*8501)
+        row=self.row(self.run_probe(),'AGENTS.md');self.assertEqual(row['characters'],8501);self.assertEqual(row['utf16_characters'],17002);self.assertEqual(row['status'],'review_agents_target')
 
     def test_user_has_separate_cap(self):
         (self.ws/'USER.md').write_text('u'*4001)

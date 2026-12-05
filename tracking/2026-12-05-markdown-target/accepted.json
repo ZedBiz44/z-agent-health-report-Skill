@@ -1,0 +1,20 @@
+{
+  "source_commit": "98cc30c4bcd5d5f30c62bac67b34ec473ef095dc",
+  "all_package_hashes_match": true,
+  "pilot_agent": "victor",
+  "agents_row": {
+    "file": "AGENTS.md",
+    "path": "/home/node/.openclaw/workspace/AGENTS.md",
+    "limit": 24000,
+    "unit": "utf16",
+    "preferred_max": 17000,
+    "bytes": 19972,
+    "characters": 19954,
+    "utf16_characters": 19954,
+    "lines": 158,
+    "sha256": "996605caec83007c5a8b1d98600539f162587cfc9a8c790a4b5d73da412af48e",
+    "status": "review_agents_target",
+    "standard": "Jack-approved target12000-17000UTF16; above17000 requires documented exception and fresh tail-rule verification; below12000 does not require padding"
+  },
+  "other_runtime_files_unchanged": true
+}
