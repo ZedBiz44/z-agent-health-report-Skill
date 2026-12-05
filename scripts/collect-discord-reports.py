@@ -13,6 +13,15 @@ AGENTS = 'Amanda Edith Frank Gohzed Grogar Harry Inga Maggie Marsha Rocky Ruby S
 CHANNEL = '1546640814573101128'
 SECTIONS = ['Check Results', 'Current Operational Problems', 'Security Actions', 'Maintenance Notices', 'Historical Records', 'Not Applicable', 'Approved Notices', 'What Needs Attention']
 
+def has_section(text, section):
+    """Recognize an exact known heading, allowing a single line wrap per gap."""
+    # Match only heading words, not missing sections mentioned in body text.
+    # A blank line, bullet, another heading, or extra word breaks the match.
+    gap = r'(?:[ \t]+|[ \t]*\r?\n[ \t]*)'
+    words = gap.join(re.escape(word) for word in section.split())
+    return re.search(r'^##[ \t]+' + words + r'[ \t]*\r?$', text, re.M) is not None
+
+
 def assemble(messages, mode):
     pending, reports = {}, {}
     for msg in sorted(messages, key=lambda m: int(m['id'])):
@@ -43,7 +52,7 @@ def assemble(messages, mode):
         row['text'] += ('\n' if row['text'] else '') + body
         if re.search(r'No changes were made\.(?:\s*\(\d+/\d+\))?\s*$', body):
             text = row['text']
-            missing = [s for s in SECTIONS if not re.search(r'^##\s+'+re.escape(s)+r'\s*$', text, re.M)]
+            missing = [s for s in SECTIONS if not has_section(text, s)]
             status = re.search(r'^\*\*Overall:\*\*\s*(Healthy|Warning|Needs Attention)\s*$', text, re.M)
             row['missingSections'] = missing
             if not missing and status:
