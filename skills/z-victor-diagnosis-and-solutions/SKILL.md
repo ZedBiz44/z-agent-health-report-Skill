@@ -93,6 +93,8 @@ description: Diagnose morning and afternoon fleet faults, complete Green repairs
 
 ## Verify and record
 
+- Read [Issues, Diagnosis and Solutions](references/issues-diagnosis-solutions.md) before the morning or afternoon human summary. Use Grade 9 language, color first for every issue, and Problem/Diagnosis/Solution/Action bullets. Preserve new/open/recovered continuity and detailed GitHub evidence.
+
 - Test the affected function, not merely process health or a responsive gateway.
 - Compare unaffected settings and validate the replacement lookup, tool action or deliverable.
 - Check whether the original failure returned. Separate narrow test success, temporary recovery and acceptance of the next original scheduled run.
