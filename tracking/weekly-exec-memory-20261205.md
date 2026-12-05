@@ -1,6 +1,6 @@
 # Amanda and Maggie weekly inspection execution memory
 
-Date: 2026-12-05 | Agent: Cody | Status: Pilot verified; rollout in progress
+Date: 2026-12-05 | Agent: Cody | Status: Both approved installations verified
 
 Jack approved diagnosis and repair on Amanda and Maggie, Amanda first. Other
 agents, container limits, supervisor policy, credentials, schedules and models
@@ -24,8 +24,9 @@ supervisor termination reason, rather than only an agent-written summary.
 The supported doctor `--lint --only core/doctor/runtime-tool-schemas` and
 complementary `--lint --skip core/doctor/runtime-tool-schemas` each run in a fresh
 CLI lifetime. Amanda measured one plus 42 checks, preserving all 43 default
-checks. Peak sampled process-tree RSS plus swap was about 1352 and 1178 MiB,
-respectively, under the original 1536 MiB supervisor budget. Runtime schema
+checks. Peak sampled command-subtree RSS plus swap was about 1352 and 1178 MiB,
+respectively; these samples excluded the supervisor's process-group anchor.
+The actual unchanged supervisor enforced its full 1536 MiB budget. Runtime schema
 inspection passed; the complementary inspection retained three warnings.
 
 The runner combines both outputs into its existing doctor result. It preserves
@@ -72,3 +73,53 @@ was checked, not treated as a pass. The final repair uses supported check
 selectors, not either heap approach.
 
 Owning workstream: https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/6
+
+## Final acceptance
+
+Runtime package source: `33da6c452542ff44ad3dd03a5899f5877edc6fa9`.
+Source review: https://github.com/ZedBiz44/z-agent-health-report-Skill/pull/14
+
+- Amanda: full installed weekly runner completed in 109.300 seconds. All nine
+  categories retained, complete/allCommandsCompleted true, supervisor reason
+  exit, code 0, no signal. Doctor partitions ran one plus 42 checks.
+- Maggie: same package installed only after Amanda passed; full weekly runner
+  completed in 100.317 seconds with the same nine-category completion and normal
+  exit. Doctor partitions ran one plus 110 checks. Native registration-only
+  inspection confirms her enabled Policy plugin adds 68 default checks;
+  Amanda has no Policy health-check registration. This explains 111 versus 43
+  without a missing-check discrepancy or a new policy change.
+- Maggie's full supervised-tree sample, now including its verified anchor
+  parent, peaked at 1,602,945,024 bytes (1528.6875 MiB) against 1536 MiB. This is
+  limited sampled margin, not sustained-capacity acceptance. Amanda's earlier
+  sample excludes the anchor and must not be compared as an identical metric.
+- Both declared six-file packages match the runtime source manifest. Full
+  configuration hashes and original container start times are unchanged.
+  No Docker OOMKilled state. Maggie's unrelated collector files are unchanged.
+- Both native skills-list results with explicit agent main show the skill
+  eligible and model-visible. Both ready/coreReady checks returned HTTP 200.
+- Eight focused tests, shared package and full-repository real-YAML validation,
+  installed native Skill Creator validation and active-state validation pass.
+
+Original failed artifacts remain unchanged. New complete artifacts:
+
+- Amanda: `20261205T214842Z-88b82819-ed5d-4cdd-9605-1e4a1901b6ed.json`
+- Maggie: `20261205T215053Z-709e6dea-17ff-4efe-9391-a660cc7d39ad.json`
+
+Both are in the owning workspace's `artifacts/health-checks/`. Protected complete
+before-images, deployment and invariant receipts, acceptance summaries, and
+private raw results remain under each owning config's
+`repair-backups/weekly-exec-memory-20261205/`.
+
+The scratch acceptance assertion initially hardcoded Amanda's 43-check count
+and therefore returned one for Maggie after the native runner had succeeded.
+Corrected the assertion, then independently read every saved result, both
+partition counts and native check registration. No duplicate full inspection
+was run to correct that assertion. An initial native discovery call lacked
+explicit agent ownership and startup-injected environment; reran that metadata
+read with main and the existing gateway environment, without credential edits.
+
+Existing browser, Codex-route, security and Maggie Policy-file warnings remain
+visible for their separate disposition. No security clearance is implied by
+completion of the runner. No restart, memory-limit increase, schedule change,
+model change, external report send, other-agent installation or new job.
+The next natural scheduled weekly invocation has not yet been observed.
