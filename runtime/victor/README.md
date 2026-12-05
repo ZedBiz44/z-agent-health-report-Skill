@@ -1,6 +1,6 @@
 # Victor collector adapter
 
-Date: 2026-12-05 | Agent: Cody | Status: Tested for deployment
+Date: 2026-12-05 | Agent: Cody | Status: Deployed and verified
 
 This source preserves the installed Victor collector's 17-agent roster and existing Ruby/Roy footer handling. Those live changes predate this repair and are absent from the canonical collector at the base commit. Their original publication gap is not explained by this repair. Replacing the live collector with the older canonical file would remove working behavior, so the installed adapter is versioned separately.
 
@@ -19,3 +19,5 @@ Fourteen collector tests passed, covering wrapped/multipart headings, every requ
 The exact pre-change collector is retained privately at `/root/cody-inga-collector-repair-20261205/collector.before.py` on the current Victor host. Preserve its recorded UID/GID and mode when restoring it atomically to Victor's installed collector path. No Gateway restart is needed for this freshly executed Python helper.
 
 The owning implementation and approval record is [health-report issue 6](https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/6). The next original scheduled collection remains separate from isolated fixture acceptance.
+
+The deployed helper matches source commit `c9206321bc739f11919e223894b71707400c1233`, SHA256 `fc2f1a0872fdbce0a1a4014d2fe6cedf737191faf22955c3737afaa67487ac67`. Installed acceptance as Victor's user and the native skill validator passed. Container starts, configuration, schedules, other skill files and original historical evidence are unchanged. [Final verification and rollback receipt](https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/6#issuecomment-7445914898).
