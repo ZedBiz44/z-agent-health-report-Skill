@@ -30,7 +30,7 @@ class HealthRunnerTests(unittest.TestCase):
             def checks(commands, env, persist):
                 captured.update(env)
                 return []
-            with patch.dict(os.environ, {'OPENCLAW_STATE_DIR': str(root), 'OPENCLAW_CONFIG_PATH': str(custom)}), patch.object(runner, 'HERE', root / 'workspace/skills/z-agent-health-report/scripts'), patch.object(runner, 'run_checks', checks), patch.object(sys, 'argv', ['runner', '--mode', 'daily']), contextlib.redirect_stdout(io.StringIO()):
+            with patch.dict(os.environ, {'OPENCLAW_STATE_DIR': str(root), 'OPENCLAW_CONFIG_PATH': str(custom)}), patch.object(runner, 'HERE', root / 'workspace/skills/z-agent-health-report/scripts'), patch.object(runner, 'cli_executable', return_value='/usr/bin/openclaw'), patch.object(runner, 'run_checks', checks), patch.object(sys, 'argv', ['runner', '--mode', 'daily']), contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(runner.main(), 0)
             self.assertEqual(captured['OPENCLAW_CONFIG_PATH'], str(custom))
 
