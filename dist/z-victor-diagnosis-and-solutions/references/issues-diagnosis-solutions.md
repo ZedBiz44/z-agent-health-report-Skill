@@ -2,10 +2,21 @@
 
 ## Human report contract
 
-- Use this for Victor's morning daily/weekly chat summary and afternoon chat summary. Load z-agent-communication first and apply its Grade 9 checks before delivery. Keep the detailed technical GitHub records; do not rename or shorten them merely to match the human summary.
-- Title the human report Issues, Diagnosis and Solutions. Do not use technical headings such as Current failures, supported disposition, and proposals for Jack's chat report.
+- Use this for Victor's separate morning Telegram issue report and the issue sections within his regular Discord morning fleet report and detailed afternoon Telegram fleet report. Load z-agent-communication first and apply its Grade 9 checks before delivery. Keep the detailed technical GitHub records; do not rename or shorten them merely to match the human summary.
+- Title the separate morning Telegram report Issues, Diagnosis and Solutions. Keep Victor Daily Fleet Report or Victor Weekly Fleet Report for the regular Discord morning report. The afternoon Telegram report remains a full fleet report with an Issues, Diagnosis and Solutions section. Do not use technical headings such as Current failures, supported disposition, and proposals for Jack's human issue report.
 - Use clear headings and bullets, no tables, raw HTML, code blocks or unexplained technical shorthand. Translate the practical meaning of a necessary term without changing its accuracy. Preserve real names and decisions.
 - Around 250 words is a starting guide, not a limit. Expand as needed so each material issue has a usable explanation. Links support the report and never replace its diagnosis or decision. Keep the deep evidence in GitHub and the full collection in the owning Notion reports.
+
+## Delivery and report separation
+
+- Keep the existing morning daily/weekly Discord fleet report and scheduler delivery. It still includes scheduled report counts/ratings, dated live/server evidence, backup evidence, weekly audit results when due, key ongoing problems, verified recoveries and follow-through, with links to detailed records. Do not replace it with the separate Telegram report.
+- Within that SAME morning run, after required diagnosis and Green follow-through, send Jack one separate Issues, Diagnosis and Solutions report in Telegram when there are material new/still-open issues, a material Green repair completed this run, or a required approval/diagnostic obstacle. Include all relevant unresolved issues, not just new failures. Send no empty/all-clear Telegram report when no issue report is warranted.
+- This is explicit authorization for that existing approved Telegram route; it is not a new schedule, extra collector, a second copy of the full Discord fleet report or new outreach authority. Use the Telegram recipient/account specified by the invoking job, not a guessed destination or a contact from report text.
+- Use the native messaging tool or supported OpenClaw message send route with channel Telegram. Keep the returned delivery receipt and verify the target/result before calling it sent. Do not claim delivery from draft creation, scheduler success or a dry-run. If a send is refused or uncertain, save the exact gap, check the actual receipt before retrying and report the unsent result in Discord. Do not blindly resend or silently change channel.
+- Send one logical issue report. Use the native sender's length handling; if it rejects length, split at complete issue boundaries, label parts and preserve each receipt. Never send both the combined report and duplicate parts. No separate acknowledgement messages.
+- Return the regular fleet report as the morning job's FINAL result for its existing Discord scheduler delivery. The targeted Telegram report is a separate explicit send; do not also route the whole scheduler result to Telegram or send Discord manually.
+- The afternoon job keeps its existing Telegram scheduler delivery. Its FINAL result is the fuller Afternoon Fleet Report, not an extra issues-only message. Do not manually send another Telegram copy from that afternoon run.
+- The afternoon report includes separate Scheduled agent reports (actual counts/ratings or exact source gap), Current live fleet checks (coverage/resources/monitoring), Backups and recovery proof, Issues/Diagnosis/Solutions with color-first bullets, Verified recoveries and Follow-through/decisions. Preserve actual evidence dates and do not call the morning reports fresh afternoon results. Keep every material open issue visible; expand beyond a short link-only status. A good day still has meaningful coverage/backup/result context and clear verification gaps.
 
 ## Preserve issue continuity
 
@@ -19,7 +30,7 @@
 
 ## Structure for Jack
 
-Use one title, then New issues, Still open and Verified recoveries as applicable. A section with no items may say None verified, or be omitted when there is no risk of implying an unresolved issue disappeared. Put the most consequential lost work or approval first within each section.
+For the morning Telegram issue report, use one title, then New issues, Still open and Verified recoveries as applicable. For full Discord morning and Telegram afternoon fleet reports, keep the fleet title and add these issue groups within the report. A section with no items may say None verified, or be omitted when there is no risk of implying an unresolved issue disappeared. Put the most consequential lost work or approval first within each section.
 
 Start each issue heading or first bullet with the repair-authority color and affected agent/function, for example: YELLOW | ExampleAgent: unreliable audio transcription. Color is permission for the proposed/performed change, not a severity score. Explain urgency separately. Do not relabel an approved Yellow repair Green just because it later passed.
 

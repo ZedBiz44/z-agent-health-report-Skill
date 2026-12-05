@@ -92,7 +92,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - Read [Issues, Diagnosis and Solutions](../z-victor-diagnosis-and-solutions/references/issues-diagnosis-solutions.md) in full. It defines Jack's human summary, color-first issue bullets and continuity checks; keep the technical GitHub record detailed.
 
 - Lead with agents unable to work or send messages, followed by completed repairs and remaining material risks.
-- Use the title Issues, Diagnosis and Solutions, readable headings and color-first issue bullets. About 250 words is a guide, never a limit that hides a material issue, diagnosis or solution. Expand as needed; links support rather than replace the explanation.
+- Preserve the regular Daily/Weekly Fleet Report in Discord, and send a separate Issues, Diagnosis and Solutions report to the approved Telegram target within this same run when material issues, a Green repair or a decision/obstacle warrant it. Follow the report reference for conditional sending, receipts and no-issue silence; no new job or duplicate full-report send. Use readable headings/color-first issue bullets. Expand beyond 250 words when needed; links do not replace usable explanation.
 - Include one collection-count sentence and links to full Fleet-Check evidence.
 - For each material finding explain affected work, afternoon observation/time, morning diagnostic result, cause or exact unknown, action taken and outcome.
 - Use the existing job's America/Edmonton timezone and actual timestamps for reporting.
