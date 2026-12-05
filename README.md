@@ -97,3 +97,7 @@ Build both exact runtime packages with python3 scripts/build-victor-packages.py;
 ## Human summaries and continuity
 
 Victor's morning and afternoon human summaries use [Issues, Diagnosis and Solutions](skills/z-victor-diagnosis-and-solutions/references/issues-diagnosis-solutions.md): Grade 9 language, color-first issue headings, Problem/Diagnosis/Solution/Action bullets, and explicit new/open/recovered continuity. Technical GitHub records retain their detail. Passing health probes or complete collection never silently resolve unfinished functional, email/authentication or security findings. Report length may expand to explain each material issue; the configured destination is changed only by Jack's explicit direction.
+
+## Clarified report delivery
+
+The regular daily/weekly morning fleet report stays in Discord. The same morning run sends a separate Issues, Diagnosis and Solutions report to the existing approved Telegram route when material issues, Green repairs or decisions/obstacles warrant it; no issue means no empty Telegram issue message. Afternoon Telegram remains one fuller fleet report covering scheduled reports, live/server/monitor evidence, backups, current and ongoing issues, recoveries and follow-through. No new schedule, duplicate collector or changed repair authority. Native send receipts, not dry-runs or draft generation, establish actual Telegram delivery.
