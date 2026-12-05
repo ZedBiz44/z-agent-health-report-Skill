@@ -14,7 +14,7 @@ for name in files:
     path.write_bytes(data)
     target=dest/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data)
     hashes[name]=hashlib.sha256(data).hexdigest()
-actual={str(p.relative_to(dest)) for p in dest.rglob('*') if p.is_file()}
+actual={p.relative_to(dest).as_posix() for p in dest.rglob('*') if p.is_file()}
 assert actual==set(files),'Unexpected runtime package file'
 manifest={'skill':'z-victor-morning-fleet-diagnosis','runtime':'dist/z-victor-morning-fleet-diagnosis','files':hashes}
 (root/'dist/victor-morning-manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

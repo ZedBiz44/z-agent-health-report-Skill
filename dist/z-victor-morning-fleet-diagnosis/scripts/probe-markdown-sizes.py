@@ -54,8 +54,8 @@ if platform=='openclaw':
     names=recognized|{p.name for p in workspace.glob('*.md') if p.is_file()}
     for name in sorted(names):
         limit=min(per,user) if name=='USER.md' and per is not None and user is not None else per if name in recognized else None
-        row=metric(workspace/name,name,limit,14000 if name=='AGENTS.md' else None,name=='AGENTS.md')
-        if name=='AGENTS.md':row['standard']='ZedBiz target10000-14000UTF16; above14000 requires documented exception and fresh tail-rule verification; below10000 does not require padding'
+        row=metric(workspace/name,name,limit,17000 if name=='AGENTS.md' else None,name=='AGENTS.md')
+        if name=='AGENTS.md':row['standard']='Jack-approved target12000-17000UTF16; above17000 requires documented exception and fresh tail-rule verification; below12000 does not require padding'
         if name in ['MEMORY.md','BOOTSTRAP.md']:row['loading']='Conditional context; inventory is not proof of injection'
         if name in ['TOOLS.md','HEARTBEAT.md']:row['loading']='Legacy file: verify installed runtime/hooks; not counted automatically'
         if name not in recognized:row['standard']='Inventory only; no invented size standard'
@@ -85,7 +85,7 @@ else:
     limits={'context_file':context,'memory':ml,'user':ul,'sources':{'memory':ms,'user':us},'unit':'Unicode characters, not OpenClaw UTF16'}
     for name in sorted({'AGENTS.md','SOUL.md','USER.md','MEMORY.md'}|{p.name for p in workspace.glob('*.md') if p.is_file()}):
         row=metric(workspace/name,name,context if name in ['AGENTS.md','SOUL.md'] else None,unit='unicode')
-        row['standard']='Hermes context rules; OpenClaw14000 target not applied'
+        row['standard']='Hermes context rules; OpenClaw17000 target not applied'
         rows.append(row)
     for name,cap,enabled in [('MEMORY.md',ml,mem.get('memory_enabled',True)),('USER.md',ul,mem.get('user_profile_enabled',True))]:
         row=metric(workspace/'memories'/name,'memories/'+name,cap,unit='unicode');row['enabled']=enabled
