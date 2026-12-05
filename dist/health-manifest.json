@@ -1,0 +1,11 @@
+{
+  "skill": "z-agent-health-report",
+  "files": {
+    "SKILL.md": "e539415224bbc6944322644d4fe3db1f1daf6d837f484ef985f4cac6ebf94b9b",
+    "scripts/run-openclaw-checks.py": "68dabd26da2e92826b15df8a4a6449abd268c0a1b70f569e8c3d99a6e882dbf2",
+    "scripts/summarize-openclaw-queues.py": "4c6f16566e109c2dce38fec8ad8be59182afb9428530814536c4c9ae69633f90",
+    "references/organization-profile.md": "9f3b178d8bd5352fb23146877ca543401238f36c48ca940a00e14ec1bbab759b",
+    "references/zedbiz-health-policy.md": "1ef9970f458aa9d1e75f4818f5cfef5e64385eba9b36fe8b1f49de3d057b7d52",
+    "references/zedbiz-approved-notices.md": "e0ea1f9f9881511095b87e543de4dba1d2405c45b5dedb7553354500eb071899"
+  }
+}

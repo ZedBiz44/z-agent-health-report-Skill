@@ -16,6 +16,40 @@ spec.loader.exec_module(runner)
 
 
 class HealthRunnerTests(unittest.TestCase):
+    def test_doctor_partitions_preserve_default_coverage_and_findings(self):
+        from unittest.mock import patch
+        commands = []
+        def launch(argv, **kwargs):
+            commands.append(argv)
+            selected = '--only' in argv
+            data = {'ok': selected, 'checksRun': 1 if selected else 42,
+                    'checksSkipped': 73 if selected else 32,
+                    'findings': [] if selected else [{'checkId': 'core/test', 'severity': 'warning'}]}
+            return subprocess.CompletedProcess(argv, 0 if selected else 1, json.dumps(data), '')
+        with patch.object(runner.subprocess, 'run', side_effect=launch):
+            result = runner.run_doctor(['openclaw', 'doctor', '--deep', '--json'], {})
+        data = json.loads(result.stdout)
+        self.assertEqual(result.returncode, 0)
+        self.assertFalse(data['ok'])
+        self.assertTrue(data['inspectionComplete'])
+        self.assertEqual((data['checksRun'], data['checksSkipped']), (43, 31))
+        self.assertEqual(len(data['findings']), 1)
+        self.assertEqual([c[-2] for c in commands], ['--only', '--skip'])
+        self.assertTrue(all('--deep' in c and '--json' in c and '--lint' in c for c in commands))
+
+    def test_doctor_failed_partition_does_not_hide_incomplete_coverage(self):
+        from unittest.mock import patch
+        good = {'ok': True, 'checksRun': 1, 'checksSkipped': 73, 'findings': []}
+        with patch.object(runner.subprocess, 'run', side_effect=[
+                subprocess.CompletedProcess([], -9, '', 'killed'),
+                subprocess.CompletedProcess([], 0, json.dumps(good), '')]):
+            result = runner.run_doctor(['openclaw', 'doctor', '--deep', '--json'], {})
+        data = json.loads(result.stdout)
+        self.assertEqual(result.returncode, 1)
+        self.assertFalse(data['ok'])
+        self.assertFalse(data['inspectionComplete'])
+        self.assertTrue(data['errors'])
+
     def test_custom_configuration_is_preserved(self):
         from unittest.mock import patch
         import contextlib
