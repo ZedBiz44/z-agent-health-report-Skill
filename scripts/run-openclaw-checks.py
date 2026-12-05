@@ -14,6 +14,52 @@ import uuid
 HERE = Path(__file__).resolve().parent
 MIN_HEADROOM = 1024 * 1024 * 1024
 PROBE_HEADROOM = 512 * 1024 * 1024
+TOOL_SCHEMA_CHECK = 'core/doctor/runtime-tool-schemas'
+
+
+def run_doctor(argv, env):
+    """Keep the same checks in separate CLI lifetimes to release loaded state.
+
+    Bare doctor JSON runs the default lint checks. Public --only/--skip
+    selectors partition that same set; no check or execution guard is removed.
+    """
+    parts = []
+    findings = []
+    errors = []
+    total_checks = 0
+    available_checks = 0
+    for selector in ('--only', '--skip'):
+        command = [*argv, '--lint', selector, TOOL_SCHEMA_CHECK]
+        result = subprocess.run(command, env=env, capture_output=True, text=True)
+        part = {'command': command, 'exitCode': result.returncode, 'stderr': result.stderr}
+        try:
+            data = json.loads(result.stdout)
+            if (result.returncode not in (0, 1) or not isinstance(data.get('ok'), bool)
+                    or not isinstance(data.get('findings'), list)
+                    or not isinstance(data.get('checksRun'), int)
+                    or not isinstance(data.get('checksSkipped'), int)
+                    or data['checksRun'] < 1
+                    or (selector == '--only' and data['checksRun'] != 1)):
+                raise ValueError('Doctor partition did not return complete check metadata')
+            part['result'] = data
+            findings.extend(data['findings'])
+            total_checks += data['checksRun']
+            available_checks = max(available_checks, data['checksRun'] + data['checksSkipped'])
+        except (ValueError, TypeError, AttributeError) as error:
+            part['stdout'] = result.stdout
+            part['error'] = str(error)
+            errors.append(str(error))
+        parts.append(part)
+    # Preserve findings when a partition fails, without claiming full coverage.
+    data = {'schemaVersion': 1, 'ok': not errors and all(p['result']['ok'] for p in parts),
+            'inspectionComplete': not errors, 'checksRun': total_checks,
+            'checksSkipped': max(0, available_checks - total_checks),
+            'findings': findings, 'parts': parts}
+    if errors:
+        data['errors'] = errors
+    # Match advisory bare --json: findings are interpreted separately from exit.
+    return subprocess.CompletedProcess(argv, 1 if errors else 0, json.dumps(data),
+                                       '\n'.join(p['stderr'] for p in parts if p['stderr']))
 
 
 def active_configuration(root):
@@ -79,7 +125,7 @@ def run_checks(commands, env, persist, sample=memory_sample):
             try:
                 # No subprocess timeout. communicate() waits for process exit;
                 # yielding a caller tool session does not advance this loop.
-                p = subprocess.run(argv, env=env, capture_output=True, text=True)
+                p = run_doctor(argv, env) if name == 'doctor' and argv[0] == 'openclaw' else subprocess.run(argv, env=env, capture_output=True, text=True)
                 row.update(execution='completed', exitCode=p.returncode, stdout=p.stdout, stderr=p.stderr)
             except OSError as error:
                 row.update(execution='failed_to_start', reason=str(error))
