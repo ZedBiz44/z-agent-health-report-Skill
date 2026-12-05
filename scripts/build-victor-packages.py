@@ -5,7 +5,7 @@ import hashlib,json
 root=Path(__file__).resolve().parents[1]
 packages={
  'z-victor-morning-fleet-diagnosis':('victor-morning-manifest.json',['SKILL.md','references/markdown-size-policy.md','scripts/audit-markdown-sizes.py','scripts/probe-markdown-sizes.py']),
- 'z-victor-diagnosis-and-solutions':('victor-diagnosis-manifest.json',['SKILL.md','references/fleet-safeguards.md','references/verified-patterns.md','references/repair-authority.md'])}
+ 'z-victor-diagnosis-and-solutions':('victor-diagnosis-manifest.json',['SKILL.md','references/fleet-safeguards.md','references/verified-patterns.md','references/repair-authority.md','references/issues-diagnosis-solutions.md'])}
 for name,(manifest_name,files) in packages.items():
  src=root/'skills'/name;dst=root/'dist'/name;hashes={}
  for rel in files:

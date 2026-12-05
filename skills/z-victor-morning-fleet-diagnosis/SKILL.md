@@ -89,8 +89,10 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 
 ## Report and preserve ownership
 
+- Read [Issues, Diagnosis and Solutions](../z-victor-diagnosis-and-solutions/references/issues-diagnosis-solutions.md) in full. It defines Jack's human summary, color-first issue bullets and continuity checks; keep the technical GitHub record detailed.
+
 - Lead with agents unable to work or send messages, followed by completed repairs and remaining material risks.
-- Aim for about 250 words, using H2/H3 headings and bullets, without tables, raw HTML or code blocks. Link detail instead of removing essential findings.
+- Use the title Issues, Diagnosis and Solutions, readable headings and color-first issue bullets. About 250 words is a guide, never a limit that hides a material issue, diagnosis or solution. Expand as needed; links support rather than replace the explanation.
 - Include one collection-count sentence and links to full Fleet-Check evidence.
 - For each material finding explain affected work, afternoon observation/time, morning diagnostic result, cause or exact unknown, action taken and outcome.
 - Use the existing job's America/Edmonton timezone and actual timestamps for reporting.
@@ -99,8 +101,7 @@ description: Prepare Victor's daily or weekly morning fleet report by reusing af
 - Identify failed scheduled work by its exact name, purpose, Mountain Time with AM/PM, safe error and affected deliverable.
 - Explain measurements by purpose. Repeated samples within one check are not separate jobs.
 - A saved journal with incomplete sources is a coverage gap; do not call it a lost journal.
-- Keep historical and optional notices out of the main action list while preserving them in records.
-- Summarize ongoing security work briefly unless a new urgent risk needs immediate attention.
+- Keep classified benign historical/optional notices in records. Carry every material unresolved issue forward visibly, including security, email/authentication and unfinished investigations, until supported closure or Jack's accepted risk; a passing probe or silence is not closure.
 - Say exactly what Jack must decide, or say no decision is needed.
 - Apply the communication skill's before-sending check. Do not report all-clear while serious findings or required checks remain unresolved.
 - Update the existing owning GitHub issue with findings, actual changes, verification and next action. Read back saved issue comments and journal/Tech Updates/activity records through approved routes.
