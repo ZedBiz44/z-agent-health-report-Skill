@@ -18,6 +18,19 @@
 - The afternoon job keeps its existing Telegram scheduler delivery. Its FINAL result is the fuller Afternoon Fleet Report, not an extra issues-only message. Do not manually send another Telegram copy from that afternoon run.
 - The afternoon report includes separate Scheduled agent reports (actual counts/ratings or exact source gap), Current live fleet checks (coverage/resources/monitoring), Backups and recovery proof, Issues/Diagnosis/Solutions with color-first bullets, Verified recoveries and Follow-through/decisions. Preserve actual evidence dates and do not call the morning reports fresh afternoon results. Keep every material open issue visible; expand beyond a short link-only status. A good day still has meaningful coverage/backup/result context and clear verification gaps.
 
+## Fleet-wide accepted trusted-team access warnings
+
+Jack accepted the channel-gated trusted-team design on December 6, 2026 and explicitly applied this decision to his whole agent team. This acceptance is fleet-wide, not limited to the four agents in Cody's initial inspection. It applies to existing and future approved ZedBiz team agents.
+
+- For OpenClaw security audit findings at warning severity, match only `security.trust_model.multi_user_heuristic` and `channels.discord.allowlisted_groups.broad_members`. Jack controls the approved agent channels, VA roles and membership; a second individual-user list is not required by this acceptance.
+- Leave these exact accepted warnings out of Victor's routine morning daily/weekly Discord reports, separate morning Telegram issue reports and afternoon Telegram reports. Do not repeat them in Still open, Security actions, Approved notices, approval requests or routine warning totals. Do not send an issues-only alert when these accepted warnings are the only items.
+- Keep native audit results, raw warning totals, original collected report counts/ratings and historical evidence unchanged. If human warning counts are needed, label them actionable counts and exclude accepted matches; do not call the native audit warning-free or say the architecture was repaired.
+- Reconcile older GitHub security/access notes with this fleet-wide acceptance before drafting. Do not carry a grouped RED security/access item forward solely because an older report repeated these two codes. Split any remaining findings into their actual independent issues.
+- This does not accept a critical finding, a different diagnostic code, a package advisory, unpinned install policy, missing integrity metadata, hook-session issue, failed check or demonstrated unauthorized access. Report those normally. Browser-enabled or tool-enabled informational summaries alone do not create a new unresolved issue.
+- Report concrete new public/unauthorized access or an unexpected privilege boundary as its own finding, even if the two generic codes also appear. Routine onboarding of another trusted VA or approved team agent is within Jack's accepted design and is not a reason to ask for this decision again.
+- Do not invent an equivalent exception for a different Hermes diagnostic code. Hermes's actual independent findings remain reportable; do not recreate a generic shared-team warning from the fact that trusted VAs use Hermes agents.
+- Preserve channels, membership, permissions, tools, runtime checks and repair authority. This is a reporting disposition, not a security-control change or an audit-result deletion. Technical evidence and Jack's acceptance remain in [the owning workstream](https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/6#issuecomment-7460561485) and its current follow-up comments.
+
 ## Preserve issue continuity
 
 - Reconcile the previous human summary, current owning GitHub issues/comments and repair/acceptance receipts before drafting. Keep new issues, still-open issues and verified recoveries distinct. Do not maintain a separate local working list.

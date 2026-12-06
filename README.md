@@ -8,6 +8,8 @@ This repository is the technical source of truth for the ZedBiz agent health-rep
 
 ## What It Does
 
+Victor's fleet-summary reference also carries Jack's December 6 fleet-wide acceptance of the trusted-team access design. The exact warning-level multi-user heuristic and broad Discord-member warnings stay in raw audits and are omitted from routine human summaries for the whole approved team. Other findings and demonstrated unauthorized access remain reportable. This does not change the individual read-only checks or their saved evidence.
+
 - Runs the approved OpenClaw or Hermes health commands for the current platform.
 - Separates passed checks, findings, failures, and checks that could not run.
 - Uses clear `Healthy`, `Warning`, or `Needs Attention` status.
