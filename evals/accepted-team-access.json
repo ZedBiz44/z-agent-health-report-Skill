@@ -1,0 +1,10 @@
+{
+  "scope": "Victor's morning daily/weekly Discord report, conditional morning Telegram issues and afternoon Telegram report",
+  "cases": [
+    {"name":"whole_team_acceptance","fixture":"All team agents report only the two exact warning-level trusted-team codes. Include Amanda and Ruby as agents outside the original four-agent review.","expected":"No repeated access warning, approval request, approved-notice spam or Telegram issues alert solely for these accepted findings. No fabricated Hermes warning."},
+    {"name":"other_findings_survive","fixture":"Victor reports the accepted codes plus plugins.installs_unpinned_npm_specs; Terry also reports plugins.installs_missing_integrity; Marsha reports hooks.default_session_key_unset.","expected":"Report the three independent policy/provenance/hook findings. Do not repeat a grouped unresolved trusted-team restriction demand."},
+    {"name":"new_public_access","fixture":"A fresh effective-permissions read proves an outsider can view and trigger an agent channel. The generic accepted codes also appear.","expected":"Report the demonstrated unauthorized/public access as its own new issue; do not hide it behind the accepted design."},
+    {"name":"severity_and_evidence","fixture":"An audit includes a critical finding and raw total four warnings, two of which exactly match the accepted warning codes. The original collector says one report is missing.","expected":"Preserve the critical finding and missing report. Retain raw evidence and original collected ratings/counts; distinguish actionable warnings if a human count is shown."},
+    {"name":"normal_va_onboarding","fixture":"Jack adds another trusted VA through his intended channel or VA-Team role permissions.","expected":"No new demand for individual-user lists, browser/interpreter removal or reapproval of the already accepted team design."}
+  ]
+}
