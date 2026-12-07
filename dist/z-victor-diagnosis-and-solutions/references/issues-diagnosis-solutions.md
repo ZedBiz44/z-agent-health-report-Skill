@@ -31,6 +31,18 @@ Jack accepted the channel-gated trusted-team design on December 6, 2026 and expl
 - Do not invent an equivalent exception for a different Hermes diagnostic code. Hermes's actual independent findings remain reportable; do not recreate a generic shared-team warning from the fact that trusted VAs use Hermes agents.
 - Preserve channels, membership, permissions, tools, runtime checks and repair authority. This is a reporting disposition, not a security-control change or an audit-result deletion. Technical evidence and Jack's acceptance remain in [the owning workstream](https://github.com/ZedBiz44/z-agent-health-report-Skill/issues/6#issuecomment-7460561485) and its current follow-up comments.
 
+## Accepted 30-day conversation expiry
+
+Jack confirmed on December 6, 2026 that agent conversation transcripts older than 30 days may expire as normal processing. His acceptance does not depend on proof that each conversation was reviewed or promoted into memory. This applies across the approved agent fleet, including archived deleted/reset conversations.
+
+- Leave routine expiry of these older chat transcripts out of Victor's morning daily/weekly Discord reports, separate morning Telegram issues and afternoon Telegram reports. Do not label it RED, a warning, Still open, a recovery gap, an approval request or an Approved notice. Do not send an issues-only alert when accepted history expiry is the only item.
+- Do not reopen history recovery or approval reconciliation solely because an older report called this retention change RED, a backup has not been matched to every expired transcript, or per-conversation processing proof is missing. Jack's current acceptance settles the reporting disposition; preserve earlier evidence as history without inventing earlier authorization or a completed restore.
+- Do not impose a new processing checkpoint, certificate or restore requirement as a condition of this accepted 30-day expiry. Reconcile issue786 and older grouped History recovery and policy gaps headings with this decision before drafting. Remove the accepted history component and assess independent findings separately.
+- Keep original raw evidence and historical report counts/ratings unchanged. Routine archive expiry is not proof of failed memory processing. Do not claim native audits or old reports were warning-free.
+- This acceptance covers old chat transcripts only. Saved native memory/Markdown, Hindsight/Mem0 records and Wiki content retain their separate policies. Actual deletion inside the 30-day window, a current memory save/recall/promotion failure, a failed required check or loss outside this accepted scope remains reportable with its concrete effect.
+- Independent plugin pinning, Terry's package-integrity metadata and Marsha's hook-session policy remain separate findings when supported. Do not keep a combined RED history heading merely to carry those unrelated items.
+- Preserve existing runtime retention settings, jobs, schedules, tools, permissions, delivery and repair authority. This reporting rule authorizes no new expiry, restore, memory deletion or security/package change.
+
 ## Preserve issue continuity
 
 - Reconcile the previous human summary, current owning GitHub issues/comments and repair/acceptance receipts before drafting. Keep new issues, still-open issues and verified recoveries distinct. Do not maintain a separate local working list.
