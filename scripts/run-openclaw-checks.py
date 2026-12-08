@@ -6,6 +6,7 @@ import fcntl
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import threading
@@ -14,6 +15,20 @@ import uuid
 HERE = Path(__file__).resolve().parent
 MIN_HEADROOM = 1024 * 1024 * 1024
 PROBE_HEADROOM = 512 * 1024 * 1024
+
+
+def cli_executable(root):
+    """Use the agent's own CLI on the VPS2 multi-user installation."""
+    if root.parent == Path('/var/lib/zedbiz/agents') and root.name in ('frank', 'suzy', 'harry'):
+        cli = Path('/opt') / ('openclaw-' + root.name) / 'node_modules/.bin/openclaw'
+    else:
+        found = shutil.which('openclaw')
+        if not found:
+            raise ValueError('OpenClaw CLI is not available; no fallback is allowed')
+        cli = Path(found)
+    if not cli.is_file() or not os.access(cli, os.X_OK):
+        raise ValueError('The selected OpenClaw CLI is not executable by this agent')
+    return str(cli)
 
 
 def active_configuration(root):
@@ -102,6 +117,7 @@ def main():
     root = active_root()
     config = active_configuration(root)
     env = dict(os.environ, OPENCLAW_STATE_DIR=str(root), OPENCLAW_CONFIG_PATH=str(config))
+    cli = cli_executable(root)
     db = root / 'state/openclaw.sqlite'
     if args.validate_only:
         print(json.dumps({'validated': True, 'stateDirectory': str(root), 'database': str(db)}))
@@ -116,17 +132,17 @@ def main():
         return 2
     deep = ['--deep'] if args.mode == 'weekly' else []
     commands = [
-        ('health', ['openclaw', 'health', '--json', '--timeout', '10000']),
-        ('channels', ['openclaw', 'channels', 'status', '--probe', '--json', '--timeout', '10000']),
+        ('health', [cli, 'health', '--json', '--timeout', '10000']),
+        ('channels', [cli, 'channels', 'status', '--probe', '--json', '--timeout', '10000']),
     ]
     if args.mode == 'weekly':
         commands.extend([
-            ('doctor', ['openclaw', 'doctor', *deep, '--json']),
-            ('security', ['openclaw', 'security', 'audit', *deep, '--json']),
-            ('gateway', ['openclaw', 'gateway', 'status', '--deep', '--json', '--timeout', '10000']),
-            ('plugins', ['openclaw', 'plugins', 'list', '--json']),
-            ('configuration', ['openclaw', 'config', 'validate', '--json']),
-            ('version', ['openclaw', '--version']),
+            ('doctor', [cli, 'doctor', *deep, '--json']),
+            ('security', [cli, 'security', 'audit', *deep, '--json']),
+            ('gateway', [cli, 'gateway', 'status', '--deep', '--json', '--timeout', '10000']),
+            ('plugins', [cli, 'plugins', 'list', '--json']),
+            ('configuration', [cli, 'config', 'validate', '--json']),
+            ('version', [cli, '--version']),
         ])
     commands.append(('queues', [sys.executable, str(HERE / 'summarize-openclaw-queues.py'), '--db', str(db), '--since-hours', '168' if args.mode == 'weekly' else '24']))
     destination = root / 'workspace/artifacts/health-checks'
